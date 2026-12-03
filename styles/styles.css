@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    margin-right: 8px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#status {
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.day {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+    margin-top: 10px;
+}
