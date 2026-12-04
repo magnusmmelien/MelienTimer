@@ -5,21 +5,55 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Medical Appliance Tracker</title>
 
-    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <h1>Medical Appliance Tracker</h1>
+    <div class="container">
 
-    <button id="onBtn">Put Appliance On</button>
-    <button id="offBtn">Take Appliance Off</button>
+        <h1>Medical Appliance Tracker</h1>
 
-    <div id="status">Currently Off</div>
+        <div class="auth-card">
+            <button id="loginBtn">
+                Sign In With Google
+            </button>
 
-    <h2>Wear Time By Day</h2>
-    <div id="history"></div>
+            <button id="logoutBtn" hidden>
+                Logout
+            </button>
 
-    <script type="module" src="scripts/script.js"></script>
+            <div id="userInfo">
+                Not signed in
+            </div>
+        </div>
+
+        <div class="tracker-card">
+
+            <div id="status" class="status off">
+                Appliance OFF
+            </div>
+
+            <button id="onBtn" disabled>
+                Put Appliance On
+            </button>
+
+            <button id="offBtn" disabled>
+                Take Appliance Off
+            </button>
+
+        </div>
+
+        <div class="history-card">
+
+            <h2>Daily Totals</h2>
+
+            <div id="history"></div>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
 
 </body>
 </html>
